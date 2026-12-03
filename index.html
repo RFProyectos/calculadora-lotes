@@ -86,6 +86,12 @@ details{margin-top:12px}summary{cursor:pointer;color:var(--pri);font-weight:700;
 <a class="btn" id="wa" href="#" target="_blank" rel="noopener" style="margin-top:14px">Quiero este plan por WhatsApp</a>
 <p class="mut" style="margin-top:12px">Tasa de 10% anual sobre saldo, cuota fija. Cifras aproximadas; las condiciones finales constan en el contrato.</p>
 </section>
+ 
+<section class="card">
+<h2>¿Prefieres otro plan?</h2>
+<p>También hay planes sin prima y/o con descuento por pronto pago.</p>
+<a class="btn" id="op" href="#" target="_blank" rel="noopener" style="background:transparent;color:var(--pri);border:2px solid var(--pri)">Pregunta por otros planes</a>
+</section>
 </main>
  
 <div class="bar"><div class="in">
@@ -127,7 +133,10 @@ function calc(){var P=T[ti][1],pr=$("pr"),pmS=$("pm"),pl=$("pl");
 $("pr").addEventListener("input",function(){prima=+this.value;calc()});
 $("pm").addEventListener("input",function(){pm=+this.value;calc()});
 $("pl").addEventListener("input",function(){N=+this.value;calc()});
+$("op").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Hola, me interesa conocer los planes de pago sin prima y con descuento por pronto pago de Mirador de Piedras Azules.");
 calc();
 </script>
 </body>
 </html>
+ 
+Claude terminó la respuesta
